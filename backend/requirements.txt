@@ -1,14 +1,14 @@
 # runtime deps for the API. Exact pins so every build installs the same thing;
 # Dependabot opens a PR when a new version is out.
-fastapi==0.162.0
-uvicorn[standard]==0.54.0
-pydantic==2.14.1
-sqlalchemy[asyncio]==2.1.6
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+sqlalchemy[asyncio]==2.1.9
 asyncpg==0.32.0
 aiosqlite==0.22.1
 alembic==1.20.1
-httpx==0.28.1
-redis==8.1.0
+httpx==0.29.0
+redis==8.2.0
 PyJWT==2.15.1
 python-dotenv==1.2.4
-anyio==4.15.1
+anyio==4.16.0
